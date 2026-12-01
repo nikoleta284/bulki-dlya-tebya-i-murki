@@ -1,6 +1,6 @@
 import React,{useEffect,useMemo,useState} from 'react';
 import {motion,AnimatePresence} from 'framer-motion';
-import {ArrowDown,ArrowRight,ArrowUpRight,ShoppingBag,Menu,X,Plus,Minus,Instagram,Heart,UserRound,Trash2,Check,LockKeyhole,Package,Images,Settings,LogOut,ChevronRight,Clock3,MapPin,Mail,Phone} from 'lucide-react';
+import {ArrowDown,ArrowRight,ArrowUpRight,ShoppingBag,Menu,X,Plus,Minus,Camera as Instagram,Heart,UserRound,Trash2,Check,LockKeyhole,Package,Images,Settings,LogOut,ChevronRight,Clock3,MapPin,Mail,Phone} from 'lucide-react';
 import {initialProducts,gallery} from './data';
 const money=n=>new Intl.NumberFormat('ru-RU').format(n)+' ₽';
 const read=(k,f)=>{try{return JSON.parse(localStorage.getItem(k))??f}catch{return f}};
